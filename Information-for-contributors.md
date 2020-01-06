@@ -1,5 +1,3 @@
-## Information for contributors
-
 ### Getting started
 // TODO
 
